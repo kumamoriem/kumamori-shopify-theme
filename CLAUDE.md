@@ -1,0 +1,1 @@
+/Users/morieriko/kumamori-shopify/konpeitonomori/AGENTS.md
